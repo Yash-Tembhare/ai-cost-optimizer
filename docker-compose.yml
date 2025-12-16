@@ -1,0 +1,6 @@
+services:
+  cost-optimizer:
+    build: .
+    volumes:
+      - ./reports:/app/reports
+    container_name: ai-cost-optimizer
